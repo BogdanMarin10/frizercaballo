@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=,device-width initial-scale=1.0">
+    <title>Mi primera web</title>
+    <style>
+      p {padding: 5px;
+      background-color: goldenrod;
+    
+    
+    }
+    h3{color: yellow;
+    background-color: black;
+  padding: 5px;}
+    </style>
+    <link
+</head>
+<body>
+  Hola mundo  ,modificando la web
+  <!--comanda-->
+<!--eticheta de text-->
+<!--titluri
+h1, h2 ,h3, h4, h5, h6
+sunt folosite pentru a crea titluri si subtitluri-->
+<!--h1 se poate folosi doar odata pe pagina,
+restul poate fi scris pe fiecare pagina de cate ori avem nevoie-->
+<h1 id="post-title">Primul meu site</H1>
+  <h2 id="post-subtitle">
+  Daca iti poti imagina sa visezi poti sa creezi programul</h2>
+  <h3>Acesta este un h3</h3>
+  
+  <!--Paragrafe (p)-->
+  <p class="description">
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur amet quibusdam accusantium. Ullam delectus dolor obcaecati. Nesciunt veniam est ab alias explicabo, iure praesentium quia eligendi et nemo ea quod!
+  </p><!-- da importanta contentului textului-->
+  <p>
+    In cadrul acestui paragraf<strong>acest text este important</strong>
+  </p>
+  <p>In acest paragraf <em> de assemenea si acest text este important</em>
+  </p>
+  <!--linkul-->
+  <a href="https://www.atigra.es" target="_blank"
+  >Cel mai bun site din lume</a>
+  <img src="https://media.istockphoto.com/id/1773270658/es/foto/peluquero-profesional-trabajando-con-un-cliente-barbudo-en-una-barber%C3%ADa-primer-plano-efecto.jpg?s=2048x2048&w=is&k=20&c=7bkruYFqrg5Yb8tMR7vVEcpQmmslDdP2UmPUC1rjHNg=" alt="Barbershop" width="250px">
+  <!--imagini locale-->
+  <img src="img/box.jpg" alt="Boxing"width="250px">
+  <!--lista-->
+  <!--dezordonata-->
+  <h3>lista dezorndonata</h3>
+  <ul>
+    <li>My friends</li>
+    <li>Rizea</li>
+    <li>Robi</li>
+    <li>Gula</li>
+    <li>Julea</li>
+  </ul>
+  <!--ordonata-->
+  <ol><h3>lista ordonata</h3>
+  <li>Style Craft</li>
+  <li>Gamma boosted</li>
+  <li>Rovra</li>
+  <li>Babyliss</li>
+  </ol>
+  <!--atribute globale-->
+  <!--
+  sintaxa:<open_label 
+  "id unic"
+  Def :genereaza un id al elementului html care directioneaza catre el
+  Atrribut de clasa
+  Sintaxa:<open_label class="name_of_class
+  Definitie:este un identificator de grup<ce poate fi aplicate mai multor elemente sau grupuri de elemente.Ideal pentru aplicare uniforma a stilulilor sau atribuirea de modificari dintr-un script-->
+
+  <!--structurarea continutului-->
+  <!--Containere-->
+  <!-- div - o cutie mare in care punem chestii ca sa le grupam-->
+   <div class="article">
+   <div class="figure">
+   <img src="https://media.istockphoto.com/id/640274128/es/foto/barbero-usando-tijeras-y-peine.jpg?s=2048x2048&w=is&k=20&c=1hJgfoOTPKWoYg9rLszZaUynnpKRYHgHjLvx5ZZuzPQ=" alt="avem o imagine" width="250px"> 
+   </div>
+   <h3>titlul postarii</h3>
+   <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit recusandae asperiores inventore! Animi eos neque, cupiditate voluptates molestias, dignissimos pariatur architecto unde culpa accusamus illum eaque illo similique sit soluta.
+   </p>
+   <!-- 
+   span-este folosit pentru detalii grupand continutul in linie in cadrul altor elemente.Va permite sa aplicati stiluri fragmentelor de text sau componentelor mici fara a peturba fluxul documentului
+    -->
+<p> este un <span class="text=descriptiv"> text descriptiv
+</span>dintr un paragraf
+</p>
+<!-- HTML semnificat  -->
+ <header>
+  <figure id="logo">
+         <img src="" alt="logo" >
+         </figure>
+         <nav>
+<ul>
+<li>casa</li>
+<li>blog</li>
+<li>despre noi</li>
+</ul>
+         </nav>
+ </header>
+<main>
+<selection id="hero">
+<figure id="hero backround">
+<img src="" alt="backround hero">
+</figure>
+<div>
+<h1>titlul paginii</h1>
+<h2> subtitlul paginii</h2>
+<button>trimite</button>
+</div>
+</selection>
+<selection id="blog">
+  <article>
+<figure>
+</figure>
+<h3> titlul postarii</h3>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis architecto tempora sapiente beatae distinctio, error fugiat, vero aperiam quibusdam ad earum veniam minus, cum quasi aut voluptates esse sequi odio!
+</p>
+  
+
+  </article>
+</selection>
+</main>
+  <footer>
+  <div id="left">
+      <h4>aboneaza-te</h4>
+         <div id="right">
+          <ul>
+            <li>github</li>
+            <li>instagram</li>
+          </ul>
+          </div>
+  </footer>
+
+  <!-- formular -->
+     <h3>formular</h3>
+      <form action="script.js" method="post">
+           <label for="name">Nume : </label>
+           <input type="text" id="name" name="name">
+
+           <label for="email">Email:</label>
+           <input type="email"
+            id="email"
+             name="email"
+             placeholder="scrie un email"/>
+
+
+           <label for="password">Parola</label>
+           <input type="password" 
+           id="password"
+           name="password"
+          placeholder="scrie parola"/>
+
+           <button type="submit">trimite</button>
+           <button type="reset">sterge</button>
+           </form>
+    </body>
+</html>

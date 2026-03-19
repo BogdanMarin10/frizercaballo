@@ -1,0 +1,24 @@
+/* Comentarii in CSS */
+/* Aplicarea stilulilor */
+/*sintaxe 
+     selector {proprietatea : valoare ;
+               proprietate : valoare;
+}
+        */
+        /*Cele mai bune stiluri in aplicarea stilulilor:incepem de la primul element HTML in jos si de la stanga la dreapta.
+        */
+        h1 {
+            background-color: rgb(204, 255, 2);
+            color:rgb(0, 255, 191);
+            text-align: center;
+            padding: 5px;
+
+        }
+        h3 {background-color: cornflowerblue;
+        color: aquamarine;}
+
+        p {
+            font-style: italic
+            color;
+        }
+        
